@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-13T09:29:27 IST" name="Default suite" finished-at="2026-06-13T09:30:13 IST" duration-ms="45292">
+    <groups>
+    </groups>
+    <test started-at="2026-06-13T09:29:27 IST" name="Default test" finished-at="2026-06-13T09:30:13 IST" duration-ms="45292">
+      <class name="project.AutomationFlight">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:29:27 IST" name="setUp" finished-at="2026-06-13T09:29:35 IST" duration-ms="7651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFlightBookingFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:29:35 IST" name="testFlightBookingFlow" description="Automate the end-to-end flight booking flow with multiple inputs" data-provider="flightData" finished-at="2026-06-13T09:29:45 IST" duration-ms="10133" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Paris]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[London]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[sriniketh]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[123 Main St London]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFlightBookingFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:29:45 IST" name="tearDown" finished-at="2026-06-13T09:29:50 IST" duration-ms="4640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:29:50 IST" name="setUp" finished-at="2026-06-13T09:29:51 IST" duration-ms="1060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFlightBookingFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:29:51 IST" name="testFlightBookingFlow" description="Automate the end-to-end flight booking flow with multiple inputs" data-provider="flightData" finished-at="2026-06-13T09:30:03 IST" duration-ms="12202" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Boston]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Berlin]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[sathwik]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[456 berlin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFlightBookingFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:30:03 IST" name="tearDown" finished-at="2026-06-13T09:30:05 IST" duration-ms="2037" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:30:05 IST" name="setUp" finished-at="2026-06-13T09:30:06 IST" duration-ms="969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFlightBookingFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:30:06 IST" name="testFlightBookingFlow" description="Automate the end-to-end flight booking flow with multiple inputs" data-provider="flightData" finished-at="2026-06-13T09:30:12 IST" duration-ms="6245" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[San Diego]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[New York]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Charan Yadav]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[789 Pine Rd NewYork]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFlightBookingFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:project.AutomationFlight@4c12331b]" started-at="2026-06-13T09:30:12 IST" name="tearDown" finished-at="2026-06-13T09:30:13 IST" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- project.AutomationFlight -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
